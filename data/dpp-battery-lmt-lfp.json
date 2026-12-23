@@ -1,0 +1,189 @@
+{
+  "digitalProductPassportId": "https://dppbatteries.com/01/09506000134352/21/D001",
+  "uniqueProductIdentifier": "https://dppbatteries.com/01/09506000134352/21/D001",
+  "granularity": "item",
+  "dppStatus": "validStatus",
+  "lastUpdated": "2027-03-02T09:00:00Z",
+  "contentSpecificationIds": [
+    "https://repository.product-passport.ec.europa.eu/semantics/core/2.0.0",
+    "https://repository.product-passport.ec.europa.eu/semantics/products/batteries/2.0.0",
+    "https://repository.product-passport.ec.europa.eu/semantics/products/batteries/subgroups/lmt/2.0.0"
+  ],
+  "registrantIdentity": "Fabricante Ficticio de Baterías, S.L.",
+  "manufacturerIdentification": {
+    "manufacturerName": "Fabricante Ficticio de Baterías, S.L.",
+    "manufacturerTradeName": "EJEMPLO"
+  },
+  "manufacturerPostalAddress": "Calle Inventada 0, 00000 Ciudad Ficticia, España",
+  "manufacturerContactDetails": {
+    "manufacturerWebsite": "https://www.example.com",
+    "manufacturerEmail": "contacto@example.com"
+  },
+  "batteryCategory": "lightMeansOfTransportBattery",
+  "batteryIdentification": {
+    "modelIdentifier": "DEMO-LMT48-40",
+    "batchNumber": "DEMO-LOTE-0001",
+    "serialNumber": "D001"
+  },
+  "manufacturingPlace": {
+    "manufacturingCountry": "ES",
+    "manufacturingLocality": "Ciudad Ficticia"
+  },
+  "manufacturingDate": "2027-02",
+  "batteryWeight": {
+    "unit": "kilogram",
+    "value": 14
+  },
+  "batteryCapacity": {
+    "unit": "ampereHour",
+    "value": 40
+  },
+  "batteryChemistry": [
+    {
+      "value": "lithiumIonLFP"
+    }
+  ],
+  "hazardousSubstances": [
+    "Hexafluorofosfato de litio (LiPF6), CAS 21324-40-3, en el electrolito",
+    "Carbonato de dimetilo, CAS 616-38-6, en el electrolito"
+  ],
+  "extinguishingAgent": {
+    "es-ES": "Agua en abundancia para refrigerar la batería desde una distancia segura. Para un fuego en el entorno, extintor de CO2 o de polvo ABC. Avisar a los bomberos de que se trata de una batería de litio-ferrofosfato."
+  },
+  "criticalRawMaterials": [
+    "lithium",
+    "graphite",
+    "phosphorus",
+    "copper",
+    "bauxiteAluminaAluminium"
+  ],
+  "renewableContentShare": {
+    "unit": "percent",
+    "value": 0
+  },
+  "minimalVoltage": {
+    "unit": "volt",
+    "value": 37.5,
+    "valueRange": {
+      "observedCharacteristic": "temperature",
+      "unit": "degreeCelsius",
+      "lowerBound": -20,
+      "upperBound": 55
+    }
+  },
+  "nominalVoltage": {
+    "unit": "volt",
+    "value": 48,
+    "valueRange": {
+      "observedCharacteristic": "temperature",
+      "unit": "degreeCelsius",
+      "lowerBound": -20,
+      "upperBound": 55
+    }
+  },
+  "maximumVoltage": {
+    "unit": "volt",
+    "value": 54.75,
+    "valueRange": {
+      "observedCharacteristic": "temperature",
+      "unit": "degreeCelsius",
+      "lowerBound": -20,
+      "upperBound": 55
+    }
+  },
+  "originalPowerCapability": {
+    "unit": "watt",
+    "value": 2000
+  },
+  "powerLimit": [
+    {
+      "unit": "watt",
+      "value": 1000,
+      "valueRange": {
+        "observedCharacteristic": "temperature",
+        "unit": "degreeCelsius",
+        "lowerBound": -20,
+        "upperBound": 0
+      }
+    },
+    {
+      "unit": "watt",
+      "value": 3000,
+      "valueRange": {
+        "observedCharacteristic": "temperature",
+        "unit": "degreeCelsius",
+        "lowerBound": 0,
+        "upperBound": 45
+      }
+    },
+    {
+      "unit": "watt",
+      "value": 1500,
+      "valueRange": {
+        "observedCharacteristic": "temperature",
+        "unit": "degreeCelsius",
+        "lowerBound": 45,
+        "upperBound": 55
+      }
+    }
+  ],
+  "notInUseTemperatureRange": {
+    "notInUseTemperatureRangeTest": {
+      "es-ES": "Almacenamiento durante 30 días al 50 % de carga a la temperatura indicada, con pérdida de capacidad inferior al 3 % (ensayo ficticio)."
+    },
+    "valueRange": {
+      "observedCharacteristic": "temperature",
+      "unit": "degreeCelsius",
+      "lowerBound": -20,
+      "upperBound": 45
+    }
+  },
+  "commercialWarrantyPeriod": {
+    "value": 36,
+    "unit": "month"
+  },
+  "internalCellResistance": {
+    "unit": "ohm",
+    "value": 0.0008
+  },
+  "internalPackResistance": {
+    "unit": "ohm",
+    "value": 0.018
+  },
+  "cycleLifeDischargeCRate": {
+    "unit": "reciprocalHour",
+    "value": 0.5
+  },
+  "separateCollectionSymbol": true,
+  "euDeclarationOfConformity": [
+    {
+      "resourceTitle": "Declaración UE de conformidad (documento ficticio)",
+      "contentType": "application/pdf",
+      "url": "https://www.example.com/docs/DEMO-LMT48-40-declaracion-UE-conformidad.pdf",
+      "language": "es-ES",
+      "checksum": {
+        "algorithm": "spdx:checksumAlgorithm_sha256",
+        "checksumValue": "5cc05a38900d3d8d76e79bdd2feb4fc766a0267113cab0207cfe0543b94cdc4c"
+      }
+    }
+  ],
+  "wasteBatteryPreventionManagementInfo": {
+    "es-ES": "Use y cargue la batería según el manual, evite golpes y temperaturas extremas, y llévela al servicio técnico si se daña: así dura más y se generan menos residuos. No la tire a la basura ni al contenedor de residuos domésticos. Entréguela en un punto de recogida de baterías o al distribuidor. Puntos de recogida del sistema colectivo de responsabilidad ampliada al que está adherido el fabricante (en este ejemplo, ficticio) y puntos limpios municipales. Cualquier distribuidor de baterías para medios de transporte ligeros la recoge sin coste para el usuario final. Centro de preparación para la reutilización autorizado (ficticio en este ejemplo). Centro autorizado de adaptación para segunda vida (ficticio en este ejemplo). Gestor autorizado de residuos de baterías de litio (ficticio en este ejemplo). Si la batería está dañada, hinchada o caliente, no la cargue. Guárdela en un lugar seco, ventilado y lejos de materiales inflamables, y avise al punto de recogida. Contenedor tachado: recogida separada obligatoria. CE: la batería cumple la legislación de la UE que le aplica, según su declaración UE de conformidad. QR: acceso a este pasaporte. Si se desecha mal, el electrolito puede liberar compuestos de flúor y disolventes inflamables, y los metales pueden contaminar suelo y agua."
+  },
+  "expectedLifetimeCycles": 2000,
+  "cycleLifeReferenceTest": {
+    "es-ES": "Ciclos a 25 °C con carga y descarga a 0,5C y 100 % de profundidad de descarga, hasta el 80 % de la capacidad inicial (ensayo ficticio)."
+  },
+  "initialRoundTripEnergyEfficiency": {
+    "unit": "percent",
+    "value": 95
+  },
+  "roundTripEfficiencyAtHalfCycleLife": {
+    "unit": "percent",
+    "value": 92
+  },
+  "cycleLifeChargeCRate": {
+    "unit": "reciprocalHour",
+    "value": 0.5
+  }
+}
