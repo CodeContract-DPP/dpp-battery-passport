@@ -410,7 +410,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
   <h1>Guía DPP Baterías</h1>
   <p>Ruta paso a paso para que un fabricante de baterías cumpla el Reglamento (UE) 2023/1542 y tenga su pasaporte digital operativo.</p>
   <div class="pk-badges"><span>Reg. (UE) 2023/1542</span><span>ESPR (UE) 2024/1781</span><span>Registro DPP: Reg. de Ejecución (UE) 2026/1778</span></div>
-  <div class="pk-version">Versión <strong>v1.3</strong> &middot; 22 diciembre 2026</div>
+  <div class="pk-version">Versión <strong>v1.4</strong> &middot; 24 diciembre 2026</div>
 </header>
 <nav class="pk-nav" aria-label="Pack DPP Baterías">
   <span class="pk-label">Pack DPP Baterías</span>
@@ -426,7 +426,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
     <div class="doc-status-icon">&#x1F7E1;</div>
     <div class="doc-status-text">
       <h3>Estado del documento: EN REVISION</h3>
-      <p>Version de trabajo alineada con la normativa vigente y su desarrollo tecnico conocido a <strong>noviembre de 2026</strong>. Incorpora la publicacion de las normas armonizadas del pasaporte digital (Decision de Ejecucion (UE) 2026/1736), su ratificacion en Espana como normas UNE y la puesta en marcha del registro DPP de la Comision (Reg. de Ejecucion (UE) 2026/1778). <strong>Novedades de esta version (22 dic 2026):</strong> las versiones del 18 dic 2026 de la documentacion tecnica del registro (esquema oficial de datos de baterias 2.0.0, que sustituye al 1.0.0 del 30 oct) y de la guia de data points (v5, 72 datos); el registro ya admite envios en su entorno de pruebas, aunque todavia no verifica el contenido; y el acto de derechos de acceso del Art. 77.9 sigue sin adoptar (consulta del borrador cerrada el 16 nov 2026).</p>
+      <p>Version de trabajo alineada con la normativa vigente y su desarrollo tecnico conocido a <strong>noviembre de 2026</strong>. Incorpora la publicacion de las normas armonizadas del pasaporte digital (Decision de Ejecucion (UE) 2026/1736), su ratificacion en Espana como normas UNE y la puesta en marcha del registro DPP de la Comision (Reg. de Ejecucion (UE) 2026/1778). <strong>Novedades de la v1.4 (24 dic 2026):</strong> se actualiza lo que Trackline hace hoy y lo que está previsto, y el mapping pasa a su versión v0.10, revisada con la guía de data points v5. <strong>Novedades de la v1.3 (22 dic 2026):</strong> las versiones del 18 dic 2026 de la documentacion tecnica del registro (esquema oficial de datos de baterias 2.0.0, que sustituye al 1.0.0 del 30 oct) y de la guia de data points (v5, 72 datos); el registro ya admite envios en su entorno de pruebas, aunque todavia no verifica el contenido; y el acto de derechos de acceso del Art. 77.9 sigue sin adoptar (consulta del borrador cerrada el 16 nov 2026).</p>
     </div>
   </div>
 </div>
@@ -760,7 +760,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
           &nbsp;&bull; <strong>72 data points</strong> &mdash; guia de la Comision (v5): los datos del Anexo XIII ordenados y clasificados por categoria.<br>
           &nbsp;&bull; <strong>Esquema oficial de la Comision</strong> (baterias 2.0.0, 18 dic 2026): esos datos como campos JSON, con nombre tecnico, tipo y nivel de acceso (publico o restringido). Es lo que lee el registro.<br>
           &nbsp;&bull; <strong>~80-90 atributos</strong> &mdash; DIN DKE SPEC 99100 / Battery Pass: referencia del consorcio, con atributos voluntarios que recomienda.<br>
-          &nbsp;&bull; <strong>166 datos</strong> &mdash; nuestro mapping Trackline v09: 97 con su campo en el esquema de la Comision y 69 de proceso, evidencia documental o aun no aplicables (huella de carbono, contenido reciclado, diligencia debida).<br><br>
+          &nbsp;&bull; <strong>165 datos</strong> &mdash; nuestro mapping Trackline v10: 104 con su campo en el esquema de la Comision y 61 de proceso, evidencia documental, retirados del esquema o aun no aplicables (huella de carbono, contenido reciclado, diligencia debida).<br><br>
           Ninguno sustituye al otro: el primero dice <em>que exige la ley</em>, el segundo <em>como lo lee el registro</em>, el tercero <em>como lo codifica la industria</em> y el cuarto <em>como se recoge y se acredita</em>.
         </p>
         <div class="doc-group">
@@ -877,9 +877,9 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
           <strong>Cyber Resilience Act</strong> &mdash; <a href="https://eur-lex.europa.eu/eli/reg/2024/2847" target="_blank" style="color:var(--purple)">Reg. (UE) 2024/2847</a>: plena aplicacion <strong>11 dic 2027</strong>. Aplicable cuando la plataforma DPP, el software asociado o el <strong>BMS</strong> entran en el ambito de &laquo;producto con elementos digitales&raquo;. Reporting obligatorio de vulnerabilidades desde <strong>11 sep 2026</strong>.
         </p>
         <p style="margin-top:8px;padding:10px 12px;background:#ecfdf5;border:1px solid #6ee7b7;border-radius:8px;font-size:13px">
-          <strong>Posicion de Trackline / Code Contract a 10 nov 2026:</strong><br>
-          &#x2713; <strong>Operativo hoy:</strong> estructurado del dataset segun Anexo XIII, validacion interna pre-publicacion, trazabilidad de eventos (quien envia, quien recibe, quien valida, hora, dia, archivo) y <strong>hash interno del dataset</strong> como prueba de integridad propia generada desde la plataforma.<br><br>
-          &#x1F52E; <strong>Roadmap:</strong> Trackline aspira a integrarse con la capa eIDAS cualificada (firma Art. 25 + sello Art. 35 + timestamp Art. 41 + QEAA via EUDI Wallet) y con el registro DPP de la Comision, <strong>ya operativo desde el 20 jul 2026, con API y con su especificacion tecnica publicada el 30 oct 2026</strong>. Hoy <em>no aporta</em> sello de tiempo cualificado ni firma cualificada eIDAS &mdash; aporta hash propio, que es prueba de integridad valida para gobernanza interna pero no equivale legalmente a sello cualificado.
+          <strong>Posicion de Trackline / Code Contract a 24 dic 2026:</strong><br>
+          &#x2713; <strong>Operativo hoy:</strong> estructurado del dataset segun Anexo XIII, validacion interna pre-publicacion, trazabilidad de eventos (quien envia, quien recibe, quien valida, hora, dia, archivo) y <strong>hash interno del dataset</strong> como prueba de integridad propia generada desde la plataforma. También la publicación del pasaporte: identificador único, QR con la página pública y JSON según el modelo oficial 2.0.0.<br><br>
+          &#x1F52E; <strong>Previsto:</strong> integración con la capa eIDAS cualificada (firma Art. 25 + sello Art. 35 + timestamp Art. 41 + QEAA via EUDI Wallet) y alta automática por API en el registro DPP de la Comisión, cuya especificación técnica vigente es del 18 dic 2026. Hoy <em>no aporta</em> sello de tiempo cualificado ni firma cualificada eIDAS &mdash; aporta hash propio, que es prueba de integridad valida para gobernanza interna pero no equivale legalmente a sello cualificado.
         </p>
         <div class="doc-group">
           <div class="doc-group-label dg-ley">LEY:</div>
@@ -976,7 +976,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
 <!-- SPEC-PACK-DPP R3: tarjeta-puente al mapping -->
 <a class="bridge-card" href="mapping-trackline-dpp.html" target="_blank">
   <div class="bc-title">&#x1F4CA; Ver el mapping completo campo a campo &#x2192;</div>
-  <div class="bc-sub">166 datos &middot; 10 fases &middot; cada dato con su campo en el esquema oficial de la Comision (baterias 2.0.0), nivel de acceso, aplicabilidad y fuente (mapping v0.9.2, dic 2026)</div>
+  <div class="bc-sub">165 datos &middot; 10 fases &middot; cada dato con su campo en el esquema oficial de la Comision (baterias 2.0.0), nivel de acceso, aplicabilidad y fuente (mapping v0.10, dic 2026)</div>
 </a>
 
 <!-- ============================================================ -->
@@ -1260,13 +1260,13 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
 <!-- ============================================================ -->
 <div style="max-width:1100px;margin:30px auto;padding:0 20px;">
   <h2 style="font-size:22px;color:var(--dark);margin-bottom:6px;">&iquest;Que exige la ley y que aporta Trackline hoy?</h2>
-  <p style="font-size:14px;color:var(--gray);margin-bottom:14px;">El Reglamento define el <em>que</em> (obligaciones funcionales). Trackline aporta el <em>como</em> operativo durante la fase de preparacion del DPP. La columna derecha distingue lo que esta operativo hoy (<strong style="color:var(--green);">&#x2713;</strong>), lo que esta en construccion (<strong style="color:#d97706;">&#x2699;</strong>) y lo que esta en roadmap pendiente del ecosistema (<strong style="color:#6b21a8;">&#x1F52E;</strong>). Trackline <strong>no emite hoy el DPP final publicable</strong>: gobierna la preparacion documental hasta que el ecosistema (registro central, FprEN, actos delegados) este operativo.</p>
+  <p style="font-size:14px;color:var(--gray);margin-bottom:14px;">El Reglamento define el <em>que</em> (obligaciones funcionales). Trackline aporta el <em>como</em> operativo. La columna derecha distingue lo que esta operativo hoy (<strong style="color:var(--green);">&#x2713;</strong>), lo que esta en construccion (<strong style="color:#d97706;">&#x2699;</strong>) y lo que está previsto (<strong style="color:#6b21a8;">&#x1F52E;</strong>). Trackline <strong>prepara y publica hoy el pasaporte</strong>. El alta en el registro europeo la hace la empresa, con nuestra ayuda.</p>
   <table style="width:100%;border-collapse:collapse;font-size:13px;background:#fff;border:1px solid var(--border);border-radius:8px;overflow:hidden;">
     <thead>
       <tr style="background:#f8fafc;">
         <th style="border:1px solid var(--border);padding:10px 12px;text-align:left;color:var(--blue);width:16%;">Elemento</th>
         <th style="border:1px solid var(--border);padding:10px 12px;text-align:left;color:var(--blue);width:42%;">Exigencia legal (Reg. 2023/1542 + ESPR)</th>
-        <th style="border:1px solid var(--border);padding:10px 12px;text-align:left;color:var(--green);width:42%;">Aporte Trackline a 10 nov 2026</th>
+        <th style="border:1px solid var(--border);padding:10px 12px;text-align:left;color:var(--green);width:42%;">Aporte Trackline a 24 dic 2026</th>
       </tr>
     </thead>
     <tbody>
@@ -1288,7 +1288,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
       <tr>
         <td style="border:1px solid var(--border);padding:10px 12px;font-weight:600;">Vista previa</td>
         <td style="border:1px solid var(--border);padding:10px 12px;">El operador economico debe poder revisar la informacion antes de su puesta a disposicion</td>
-        <td style="border:1px solid var(--border);padding:10px 12px;background:#fff8eb;"><strong style="color:var(--green);">&#x2713;</strong> Vista previa parcial del DPP antes de publicacion. <strong style="color:#d97706;">&#x2699;</strong> Vista previa completa con segmentacion por audiencia (publico / autoridades / interes legitimo) en construccion.</td>
+        <td style="border:1px solid var(--border);padding:10px 12px;background:#fff8eb;"><strong style="color:var(--green);">&#x2713;</strong> Vista previa del pasaporte antes de publicarlo. <strong style="color:#d97706;">&#x2699;</strong> En construcción: separar la parte pública de la restringida. Quién ve cada dato lo fijará el acto de ejecución del Art. 77.9, todavía pendiente; cuando se apruebe, lo adaptaremos.</td>
       </tr>
       <tr>
         <td style="border:1px solid var(--border);padding:10px 12px;font-weight:600;">Accesos por rol</td>
@@ -1298,21 +1298,21 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
       <tr>
         <td style="border:1px solid var(--border);padding:10px 12px;font-weight:600;">QR / publicacion</td>
         <td style="border:1px solid var(--border);padding:10px 12px;">QR (data carrier) e identificador unico conforme a ISO/IEC 15459 (Arts. 13.6 + 77.3); carga del identificador unico en el registro DPP (Art. 77.10, anadido por el ESPR, en relacion con el Art. 13 ESPR y el Reg. de Ejecucion (UE) 2026/1778)</td>
-        <td style="border:1px solid var(--border);padding:10px 12px;background:#f5f3ff;"><strong style="color:#6b21a8;">&#x1F52E;</strong> Roadmap: emision del DPP final + QR fisico + conexion al registro DPP de la Comision, <strong>operativo desde el 20 jul 2026</strong>. Trackline esta siendo preparado para esa integracion.</td>
+        <td style="border:1px solid var(--border);padding:10px 12px;background:#f7fdf9;"><strong style="color:var(--green);">&#x2713;</strong> Identificador único, QR con la página pública y JSON según el modelo oficial 2.0.0. <strong style="color:#6b21a8;">&#x1F52E;</strong> Previsto: alta automática en el registro por API.</td>
       </tr>
       <tr>
         <td style="border:1px solid var(--border);padding:10px 12px;font-weight:600;">Actualizacion</td>
         <td style="border:1px solid var(--border);padding:10px 12px;">Datos actualizados durante el ciclo de vida; informacion derivada del uso (Art. 14 + Anexo XIII, punto 4)</td>
-        <td style="border:1px solid var(--border);padding:10px 12px;background:#f5f3ff;"><strong style="color:var(--green);">&#x2713;</strong> Actualizacion documental manual con historial fechado y trazado. <strong style="color:#6b21a8;">&#x1F52E;</strong> Integracion BMS en tiempo real en roadmap.</td>
+        <td style="border:1px solid var(--border);padding:10px 12px;background:#f5f3ff;"><strong style="color:var(--green);">&#x2713;</strong> Actualizacion documental manual con historial fechado y trazado. <strong style="color:#6b21a8;">&#x1F52E;</strong> Previsto: recibir los datos del BMS automáticamente.</td>
       </tr>
       <tr>
         <td style="border:1px solid var(--border);padding:10px 12px;font-weight:600;">Capa eIDAS cualificada</td>
         <td style="border:1px solid var(--border);padding:10px 12px;">El Reglamento <em>no exige</em> firma/sello cualificado eIDAS, pero aporta valor probatorio reforzado para inspecciones, garantias y litigios</td>
-        <td style="border:1px solid var(--border);padding:10px 12px;background:#f5f3ff;"><strong style="color:#6b21a8;">&#x1F52E;</strong> Roadmap: firma electronica cualificada (Art. 25), sello electronico cualificado (Art. 35), sello de tiempo cualificado (Art. 41), QEAA via EUDI Wallet.</td>
+        <td style="border:1px solid var(--border);padding:10px 12px;background:#f5f3ff;"><strong style="color:#6b21a8;">&#x1F52E;</strong> Previsto: firma electronica cualificada (Art. 25), sello electronico cualificado (Art. 35), sello de tiempo cualificado (Art. 41), QEAA via EUDI Wallet.</td>
       </tr>
     </tbody>
   </table>
-  <p style="font-size:11px;color:var(--gray);margin-top:8px;font-style:italic;">El Reglamento no exige una tecnologia concreta (blockchain, firma cualificada, etc.); exige resultados funcionales. Trackline gobierna la preparacion documental del DPP &mdash; estructurado, validado, trazable y con hash propio &mdash; hasta que el ecosistema permita la publicacion final. Las capacidades marcadas con <strong style="color:#d97706;">&#x2699;</strong> y <strong style="color:#6b21a8;">&#x1F52E;</strong> no estan operativas hoy.</p>
+  <p style="font-size:11px;color:var(--gray);margin-top:8px;font-style:italic;">El Reglamento no exige una tecnologia concreta (blockchain, firma cualificada, etc.); exige resultados funcionales. Las capacidades marcadas con <strong style="color:#d97706;">&#x2699;</strong> y <strong style="color:#6b21a8;">&#x1F52E;</strong> no estan operativas hoy.</p>
 </div>
 
 <!-- ============================================================ -->
@@ -1371,8 +1371,8 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
 
 <div class="cta-section">
   <div class="cta-box">
-    <h2>&#x1F6E0;&#xFE0F; Proximos pasos: preparacion hoy &rarr; publicacion cuando el ecosistema lo permita</h2>
-    <p>Trackline es la plataforma de Code Contract para la <strong>fase de preparacion del DPP</strong>. Hoy gobierna estructurado, validacion, trazabilidad y previsualizacion interna. La publicacion final (QR fisico + inscripcion del identificador unico en el registro DPP) se incorporara conforme avance la integracion: el registro ya esta operativo desde julio de 2026, mientras que los actos delegados de contenido y de derechos de acceso siguen pendientes. El <strong>sellado cualificado eIDAS es una capa voluntaria</strong> que Trackline puede anadir para reforzar el valor probatorio: <em>no</em> existe obligacion legal de sellar cualificadamente cada pasaporte. El Reg. (UE) 2026/1778 si preve mecanismos eIDAS para verificar la identidad del operador que accede al registro, que es cosa distinta.</p>
+    <h2>&#x1F6E0;&#xFE0F; Qué hace Trackline hoy y qué está previsto</h2>
+    <p>Trackline es la plataforma de Code Contract para <strong>preparar y publicar el pasaporte</strong>. El alta en el registro europeo la hace la empresa, con nuestra ayuda: el alta de empresas funciona desde julio de 2026, y el registro todavía no verifica el contenido de los pasaportes. Siguen pendientes varios actos delegados de contenido y el acto de ejecución de derechos de acceso (Art. 77.9). El <strong>sellado cualificado eIDAS es una capa voluntaria</strong> que Trackline puede anadir para reforzar el valor probatorio: <em>no</em> existe obligacion legal de sellar cualificadamente cada pasaporte. El Reg. (UE) 2026/1778 si preve mecanismos eIDAS para verificar la identidad del operador que accede al registro, que es cosa distinta.</p>
     <div class="cta-steps">
       <div class="cta-step">
         <div class="cta-step-num" style="background:var(--green);color:#fff;">Hoy &#x2713;</div>
@@ -1385,14 +1385,19 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
         <p>Cada dato se registra con su cadena de eventos: quien lo aporto, quien lo recibio, quien lo valido, dia y hora, archivo. Trackline genera un <strong>hash interno del dataset</strong> como prueba de integridad propia (no equivale a sello cualificado eIDAS).</p>
       </div>
       <div class="cta-step">
-        <div class="cta-step-num" style="background:#d97706;color:#fff;">En curso &#x2699;</div>
-        <h4>Vista previa y gobernanza por rol</h4>
-        <p>Vista previa del DPP por audiencia (publico / autoridades / interes legitimo) y permisos granulares por rol (Administrador, Calidad, Produccion, Sostenibilidad, Organismo Notificado). En construccion para llegar listo al deadline.</p>
+        <div class="cta-step-num" style="background:var(--green);color:#fff;">Hoy &#x2713;</div>
+        <h4>Publicación del pasaporte</h4>
+        <p>Identificador único, QR con la página pública y JSON según el modelo oficial 2.0.0.</p>
       </div>
       <div class="cta-step">
-        <div class="cta-step-num" style="background:#6b21a8;color:#fff;">Roadmap &#x1F52E;</div>
-        <h4>Publicacion final cuando el ecosistema este listo</h4>
-        <p>Emision del JSON DPP definitivo, generacion del data carrier QR fisico, conexion al registro central DPP (operativo desde jul 2026), e integracion con la capa eIDAS cualificada. Trackline esta siendo preparado para activar esta fase cuando los actos delegados y normas armonizadas esten en vigor.</p>
+        <div class="cta-step-num" style="background:#d97706;color:#fff;">En curso &#x2699;</div>
+        <h4>Acceso a los datos</h4>
+        <p>Separar la parte pública de la restringida, y permisos por rol dentro de la empresa (Administrador, Calidad, Producción, Sostenibilidad, Organismo Notificado).</p>
+      </div>
+      <div class="cta-step">
+        <div class="cta-step-num" style="background:#6b21a8;color:#fff;">Previsto &#x1F52E;</div>
+        <h4>Automatización y sello cualificado</h4>
+        <p>Alta automática en el registro europeo por API, datos del BMS recibidos automáticamente, y firma y sello cualificados (eIDAS).</p>
       </div>
     </div>
     <div class="cta-links">
@@ -1427,7 +1432,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; b
   <a href="https://github.com/batterypass/BatteryPassDataModel" target="_blank">BatteryPassDataModel (GitHub)</a><br>
 </footer>
 <div class="pk-strip">
-  <strong>Pack DPP Baterías</strong> &mdash; Guía v1.3 &middot; Mapping v0.9.2 &middot; Visor v2.1 &middot; Validador v0.4 &middot; act. 22 diciembre 2026 &middot; <a href="https://web.codecontractplattform.com/" target="_blank" rel="noopener">Trackline</a> by <a href="https://codecontract.io" target="_blank" rel="noopener">Code Contract S.L.</a><br>
+  <strong>Pack DPP Baterías</strong> &mdash; Guía v1.4 &middot; Mapping v0.10 &middot; Visor v2.1 &middot; Validador v0.5 &middot; act. 24 diciembre 2026 &middot; <a href="https://web.codecontractplattform.com/" target="_blank" rel="noopener">Trackline</a> by <a href="https://codecontract.io" target="_blank" rel="noopener">Code Contract S.L.</a><br>
   <em>Documentación y herramientas orientativas: no constituyen asesoramiento jurídico. Consulta siempre el texto oficial del Reglamento y de los actos vigentes.</em>
 </div>
 
