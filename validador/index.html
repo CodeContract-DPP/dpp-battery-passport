@@ -113,7 +113,7 @@ details summary{cursor:pointer;font-weight:700;font-size:13px;color:var(--dark)}
   <h1>Validador DPP Baterías</h1>
   <p>Comprueba la parte pública de un pasaporte digital de batería frente a lo que exige el Reglamento (UE) 2023/1542 (Anexo XIII, Anexo VI parte A y art. 77). Detecta lo que falta, lo que no cuadra y lo que no es verificable desde fuera.</p>
   <div class="pk-badges"><span>Reg. (UE) 2023/1542</span><span>Anexo XIII · parte pública</span></div>
-  <div class="pk-version">Versión <strong>v0.5</strong> &middot; 23 diciembre 2026</div>
+  <div class="pk-version">Versión <strong>v0.6</strong> &middot; 30 diciembre 2026</div>
 </header>
 <nav class="pk-nav" aria-label="Pack DPP Baterías">
   <span class="pk-label">Pack DPP Baterías</span>
@@ -217,7 +217,7 @@ details summary{cursor:pointer;font-weight:700;font-size:13px;color:var(--dark)}
   Herramienta orientativa: comprueba lo que se ve desde fuera; no acredita la veracidad de los datos ni la conformidad de la batería.
 </footer>
 <div class="pk-strip">
-  <strong>Pack DPP Baterías</strong> &mdash; Guía v1.3 &middot; Mapping v0.9.2 &middot; Visor v2.1 &middot; Validador v0.5 &middot; act. 23 diciembre 2026 &middot; <a href="https://web.codecontractplattform.com/" target="_blank" rel="noopener">Trackline</a> by <a href="https://codecontract.io" target="_blank" rel="noopener">Code Contract S.L.</a><br>
+  <strong>Pack DPP Baterías</strong> &mdash; Guía v1.7 &middot; Mapping v0.12 &middot; Visor v2.2 &middot; Validador v0.6 &middot; act. 30 diciembre 2026 &middot; <a href="https://web.codecontractplattform.com/" target="_blank" rel="noopener">Trackline</a> by <a href="https://codecontract.io" target="_blank" rel="noopener">Code Contract S.L.</a><br>
   <em>Documentación y herramientas orientativas: no constituyen asesoramiento jurídico. Consulta siempre el texto oficial del Reglamento y de los actos vigentes.</em>
 </div>
 
@@ -238,7 +238,7 @@ details summary{cursor:pointer;font-weight:700;font-size:13px;color:var(--dark)}
    applies: categorías a las que aplica · due: 'now' | 'pending' (no exigible aún)
    labels: expresiones que identifican el dato en el texto (ES/EN)
    ============================================================ */
-const VERSION = 'v0.5 · 23 dic 2026';
+const VERSION = 'v0.6 · 30 dic 2026';
 const RULES = [
  // --- Identificación y fabricante (Anexo VI parte A, vía Anexo XIII.1.a) ---
  {id:'fab_nombre', g:'id', label:'Nombre o marca del fabricante', legal:'Anexo VI parte A.1 · Anexo XIII.1.a', applies:['IND','LMT','EV'], due:'now',
@@ -286,7 +286,7 @@ const RULES = [
  {id:'renovable', g:'sost', label:'Porcentaje de contenido renovable', legal:'Anexo XIII.1.f', applies:['IND','LMT','EV'], due:'now',
   labels:[/\b(contenido renovable|renewable content|renewable share)\b/i], num:/(\d+(?:[.,]\d+)?)\s*%/},
  {id:'duediligence', g:'sost', label:'Abastecimiento responsable (informe de diligencia debida)', legal:'Anexo XIII.1.d · art. 52.3', applies:['IND','LMT','EV'], due:'pending',
-  dueNote:'Obligaciones de diligencia debida aplazadas al 18/08/2027 por el Reg. (UE) 2025/1561.',
+  dueNote:'Las obligaciones se aplican desde el 18/08/2027 a empresas o grupos con 200 M€ de facturación o más. El primer informe es, como tarde, el 18/08/2028 (arts. 47 y 52.3, según el Reg. (UE) 2026/2835).',
   labels:[/\b(diligencia debida|due diligence|abastecimiento responsable|responsible sourcing)\b/i]},
 
  // --- Rendimiento y durabilidad (Anexo XIII.1 g-p · art. 10 · Anexo IV) ---

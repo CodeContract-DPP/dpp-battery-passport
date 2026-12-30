@@ -144,7 +144,7 @@ ul.l li{margin:2px 0}
 <p class="foot">
   Demostración con datos ficticios: el fabricante, la batería, los documentos y las personas no existen.<br>
   Base legal: <a href="https://eur-lex.europa.eu/eli/reg/2023/1542/oj" target="_blank" rel="noopener">Reglamento (UE) 2023/1542</a> (art. 77, 78 y anexo XIII) · <a href="https://eur-lex.europa.eu/eli/reg_impl/2026/1778/oj" target="_blank" rel="noopener">Reglamento de Ejecución (UE) 2026/1778</a> · Formato: artefactos semánticos del Registro DPP 2.0.0 (Comisión Europea, 18-dic-2026).<br>
-  Pack DPP Baterías · Visor v2.1 · 22 diciembre 2026 · <a href="https://web.codecontractplattform.com/" target="_blank" rel="noopener">Trackline</a> by <a href="https://codecontract.io" target="_blank" rel="noopener">Code Contract S.L.</a> · No constituye asesoramiento jurídico.
+  Pack DPP Baterías · Visor v2.2 · 30 diciembre 2026 · <a href="https://web.codecontractplattform.com/" target="_blank" rel="noopener">Trackline</a> by <a href="https://codecontract.io" target="_blank" rel="noopener">Code Contract S.L.</a> · No constituye asesoramiento jurídico.
 </p>
 </div>
 
@@ -404,7 +404,7 @@ function render(){
     row('Declaración UE de conformidad',doc(d.euDeclarationOfConformity),'doc','art. 18')+
     row('Prevención y gestión de residuos',esc(ml(w)),'raee','art. 74.1 · anexo XIII.1.s'), false);
   // 5. Aún no exigible
-  const NYE=[['Huella de carbono (declaración, clase de rendimiento y etiqueta)','Depende de los actos del art. 7 para cada categoría, aún no adoptados.'],['Contenido reciclado (cobalto, litio, níquel y plomo)','Depende del acto del art. 8.1, aún no adoptado; para LMT, la documentación se exige más adelante.'],['Abastecimiento responsable (diligencia debida)','Obligación aplazada al 18-08-2027 (Reglamento (UE) 2025/1561).']];
+  const NYE=[['Huella de carbono (declaración, clase de rendimiento y etiqueta)','Depende de los actos del art. 7 para cada categoría, aún no adoptados.'],['Contenido reciclado (cobalto, litio, níquel y plomo)','Depende del acto del art. 8.1, aún no adoptado; para LMT, la documentación se exige más adelante.'],['Abastecimiento responsable (diligencia debida)','Las obligaciones se aplican desde el 18-08-2027 a empresas o grupos con 200 millones de euros de facturación o más. El primer informe es, como tarde, el 18-08-2028 (arts. 47 y 52.3, según el Reg. (UE) 2026/2835).']];
   h+=sec('nye','Datos que aún no se exigen','nye','Aún no exigible','La guía de data points de la Comisión (v5, 18-dic-2026) no los exige en febrero de 2027, y el formato oficial 2.0.0 no los incluye todavía. Trackline ya puede ir recogiendo los documentos que los alimentarán.',
     NYE.map(([k,v])=>`<div class="row"><div class="k">${esc(k)}</div><div class="v nye">Aún no exigible (pendiente de acto)</div><div class="src">${esc(v)}</div></div>`).join(''), false);
 
